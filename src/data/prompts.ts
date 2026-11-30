@@ -1,3 +1,9 @@
+import aiGirlsImg from "../assets/images/prompt_ai_girls_1796057851130.jpg";
+import cinematicImg from "../assets/images/prompt_cinematic_1796057851515.jpg";
+import coupleImg from "../assets/images/prompt_couple_1796057851828.jpg";
+import babyImg from "../assets/images/prompt_baby_1796057852713.jpg";
+import festivalImg from "../assets/images/prompt_festival_1796057853140.jpg";
+import natureImg from "../assets/images/prompt_nature_1796057853071.jpg";
 import { CategoryInfo, GeneratorStyleOption, PromptItem } from "../types";
 import { PROMPTS_PART_1 } from "./promptsPart1";
 import { PROMPTS_PART_2 } from "./promptsPart2";
@@ -6,32 +12,32 @@ export const CATEGORIES: CategoryInfo[] = [
   {
     name: "AI Girls",
     tagline: "Editorial portraits & modern fashion",
-    imageUrl: "/src/assets/images/prompt_ai_girls_1796057851130.jpg",
+    imageUrl:aiGirlsImg ,
   },
   {
     name: "Cinematic",
     tagline: "Anamorphic film & moody street frames",
-    imageUrl: "/src/assets/images/prompt_cinematic_1796057851515.jpg",
+    imageUrl: cinematicImg ,
   },
   {
     name: "Couple",
     tagline: "Romantic pre-wedding & candid moments",
-    imageUrl: "/src/assets/images/prompt_couple_1796057851828.jpg",
+    imageUrl: coupleImg ,
   },
   {
     name: "Baby",
     tagline: "Soft daylight milestone portraits",
-    imageUrl: "/src/assets/images/prompt_baby_1796057852713.jpg",
+    imageUrl: babyImg ,
   },
   {
     name: "Festival",
     tagline: "Holi, Diwali & vibrant Indian culture",
-    imageUrl: "/src/assets/images/prompt_festival_1796057853140.jpg",
+    imageUrl: festivalImg ,
   },
   {
     name: "Nature",
     tagline: "Himalayan peaks & serene landscapes",
-    imageUrl: "/src/assets/images/prompt_nature_1796057853071.jpg",
+    imageUrl: natureImg ,
   },
   {
     name: "Business",
