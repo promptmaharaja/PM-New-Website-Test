@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Maharaja",
+  "description": "India's premier AI prompt library and image generation studio. Discover, copy, favorite, and generate with curated prompts across AI Girls, Cinematic, Couple, Baby, Festival, Nature, and Business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
